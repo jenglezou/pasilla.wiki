@@ -3,7 +3,7 @@ Parsley is a framework that allows testers to create Protractor tests without wr
 It all sounds a little too good to be true and, in a way, it is because there is no such thing as a magic bullet.  The JavaScript Protractor code underpinning each keyword still has to be handcrafted.  Parsley helps with this by standardising the way in which the keyword program code is written - how it is called, how it handles data passed to it, and how it can be reused and combined with other keywords to form a script.
 
 **Dependencies**
-* Node package ***[keyword](https://www.npmjs.com/package/protractor)*** - npm install protractor -g
+* Node package ***[protractor](https://www.npmjs.com/package/protractor)*** - npm install protractor -g
 * Node package ***[keyword](https://www.npmjs.com/package/keyword)*** - npm install keyword
 * Node package ***[async](https://www.npmjs.com/package/async)*** - npm install async
 * Node package ***[dictionaryjs](https://www.npmjs.com/package/dictionaryjs)*** - npm install dictionaryjs
