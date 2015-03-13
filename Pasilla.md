@@ -1,0 +1,1 @@
+Quick links: [Create a New Automated Test](Create-a-New-Test "Click to go directly to that page")
