@@ -1,0 +1,9 @@
+* Create an Excel test spreadsheet (in tests/)
+* Generate the .pro.js and .script.js files (run utilities/GenerateMultiScriptnProJS.hta)
+* Add the test data into the test data Excel spreadsheet (data/TestData.xlsm)
+* Generate the .data.js files (click Generate in Control sheet of data/TestData.xlsm)
+* Add the command line to run the tests into a new/existing .bat file
+* Add (commit and push) the new files to Git Hub
+* Add the .bat file to a TeamCity build configuration
+* Run the build configuration from TeamCity (it will get the changes from Git Hub and run tests)
+* Check the run results
