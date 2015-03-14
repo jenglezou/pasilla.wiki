@@ -6,4 +6,4 @@
 * Add (commit and push) the new files to Git Hub
 * Add the .bat file to a TeamCity build configuration
 * Run the tests (build configuration) from TeamCity (it will get the changes from Git Hub and run the build configuration)
-* Check the test run results
+* Check the test run results (defaults to /temp/AutomatedTestResults/ but this can be changed in [protractorConfig](https://github.com/jenglezou/pasilla/blob/master/protractorConfig.js))
