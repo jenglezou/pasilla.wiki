@@ -1,6 +1,6 @@
-* Create an Excel test spreadsheet (in tests/)
-* Generate the .pro.js and .script.js files (run utilities/GenerateScriptnProJS.hta)
-* Add the test data into the test data Excel spreadsheet (data/TestData.xlsm)
+* Create an Excel test spreadsheet (in [tests/](https://github.com/jenglezou/pasilla/tree/master/tests))
+* Generate the .pro.js and .script.js files (run [utilities/GenerateScriptnProJS.hta](https://github.com/jenglezou/pasilla/blob/master/utilities))
+* Add the test data into the test data Excel spreadsheet ([data/TestData.xlsm](https://github.com/jenglezou/pasilla/tree/master/data))
 * Generate the .data.js files (click Generate in Control sheet of data/TestData.xlsm)
 * Add the command line to run the tests into a new/existing .bat file
 * Add (commit and push) the new files to Git Hub
