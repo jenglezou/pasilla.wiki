@@ -11,3 +11,130 @@ Pasilla is pretty much the same except for the introduction of a script file (en
 
 <img width="500" src="https://github.com/jenglezou/pasilla/blob/master/documentation/ImagesForWiki/PasillaRunOverviewGrey.png"/>
 
+````Javascript
+describe('Example test scenario', function () {
+
+// ---------------------------------------------------
+// ---------------------------------------------------
+    it("Start", function () {
+
+        // code for functionality goes here
+        // can use expect().toEqual() for assertions
+    },120000);
+
+// ---------------------------------------------------
+// ---------------------------------------------------
+    it("Signin", function () {
+        var username='testuser1';
+		var password='3X4mpl3';
+
+        // code for functionality goes here
+        // can use expect().toEqual() for assertions
+    },120000);
+
+// ---------------------------------------------------
+// ---------------------------------------------------
+    it("DoSomething A", function () {
+        var dataItem1='DataItem';
+
+        // code for functionality goes here
+        // can use expect().toEqual() for assertions
+    },120000);
+
+// ---------------------------------------------------
+// ---------------------------------------------------
+    it("DoSomething B", function () {
+        var dataItem1='DataItem';
+
+        // code for functionality goes here
+        // can use expect().toEqual() for assertions
+    },120000);
+
+// ---------------------------------------------------
+// ---------------------------------------------------
+    it("DoSomething C", function () {
+        var dataItem1='DataItem';
+
+        // code for functionality goes here
+        // can use expect().toEqual() for assertions
+    },120000);
+
+// ---------------------------------------------------
+// ---------------------------------------------------
+    it("DoSomething D", function () {
+        var dataItem1='DataItem';
+
+        // code for functionality goes here
+        // can use expect().toEqual() for assertions
+    },120000);
+
+// ---------------------------------------------------
+// ---------------------------------------------------
+    it("DoSomething E", function () {
+        // code for functionality goes here
+        // can use expect().toEqual() for assertions
+    },120000);
+
+	// ---------------------------------------------------
+// ---------------------------------------------------
+    it("Signout", function () {
+
+        // code for functionality goes here
+        // can use expect().toEqual() for assertions
+    },120000);
+	
+// ---------------------------------------------------
+// ---------------------------------------------------
+    it("End", function () {
+
+        // code for functionality goes here
+        // can use expect().toEqual() for assertions
+    },120000);
+
+}, 60000);
+````
+
+````java
+describe('Example test scenario', function () {				// ---------------------------------------------------
+                                                            // ---------------------------------------------------
+// ---------------------------------------------------          it("DoSomething C", function () {
+// ---------------------------------------------------              var dataItem1='DataItem';
+    it("Start", function () {                               
+                                                                    // code for functionality goes here
+        // code for functionality goes here                         // can use expect().toEqual() for assertions
+        // can use expect().toEqual() for assertions            },120000);
+    },120000);                                              
+                                                            // ---------------------------------------------------
+// ---------------------------------------------------      // ---------------------------------------------------
+// ---------------------------------------------------          it("DoSomething D", function () {
+    it("Signin", function () {                                      var dataItem1='DataItem';
+        var username='testuser1';                           
+		var password='3X4mpl3';                                     // code for functionality goes here
+                                                                    // can use expect().toEqual() for assertions
+        // code for functionality goes here                     },120000);
+        // can use expect().toEqual() for assertions        
+    },120000);                                              // ---------------------------------------------------
+                                                            // ---------------------------------------------------
+// ---------------------------------------------------          it("DoSomething E", function () {
+// ---------------------------------------------------              // code for functionality goes here
+    it("DoSomething A", function () {                               // can use expect().toEqual() for assertions
+        var dataItem1='DataItem';                               },120000);
+                                                            
+        // code for functionality goes here                 	// ---------------------------------------------------
+        // can use expect().toEqual() for assertions        // ---------------------------------------------------
+    },120000);                                                  it("Signout", function () {
+                                                            
+// ---------------------------------------------------              // code for functionality goes here
+// ---------------------------------------------------              // can use expect().toEqual() for assertions
+    it("DoSomething B", function () {                           },120000);
+        var dataItem1='DataItem';                           	
+                                                            // ---------------------------------------------------
+        // code for functionality goes here                 // ---------------------------------------------------
+        // can use expect().toEqual() for assertions            it("End", function () {
+    },120000);                                              
+                                                                    // code for functionality goes here
+                                                                    // can use expect().toEqual() for assertions
+                                                                },120000);
+                                                            
+                                                            }, 60000);
+````
