@@ -83,10 +83,10 @@ The Pasilla script above was, in fact, generated from the following spreadsheet.
 |-----------|-----------|
 |[./protractorConfig](https://github.com/jenglezou/pasilla/blob/master/protractorConfig.js)|The protractor configuration file. It is has been made general enough to be used for all test runs.|
 |[./documentation/](https://github.com/jenglezou/pasilla/tree/master/documentation)| Where any documentation (docs, presentations, images) can be placed for reference and safekeeping. |
-|./pages/ | When writing end-to-end tests, a common pattern is to use [Page Objects](https://code.google.com/p/selenium/wiki/PageObjects). Page Objects help you write cleaner tests by encapsulating information about the elements on your application page. A Page Object can be reused across multiple tests, and if the template of your application changes, you only need to update the Page Object.See [https://github.com/angular/protractor/blob/master/docs/page-objects.md](https://github.com/angular/protractor/blob/master/docs/page-objects.md) for more information. |
-|./helpers/ |  |
-|./keywords/ |  |
-|./utilities/|  |
-|./templates/|  |
-|./tests/|  |
-|./data/|  |
+|[./pages/](https://github.com/jenglezou/pasilla/tree/master/pages) | When writing end-to-end tests, a common pattern is to use [Page Objects](https://code.google.com/p/selenium/wiki/PageObjects). Page Objects help you write cleaner tests by encapsulating information about the elements on your application page. A Page Object can be reused across multiple tests, and if the template of your application changes, you only need to update the Page Object. See [https://github.com/angular/protractor/blob/master/docs/page-objects.md](https://github.com/angular/protractor/blob/master/docs/page-objects.md) for more information. |
+|[./helpers/](https://github.com/jenglezou/pasilla/tree/master/helpers)| Framework functionality and other general purpose functions.|
+|[./keywords/](https://github.com/jenglezou/pasilla/tree/master/keywords) | The high-level keywords used in test scripts and low-level (private) keywords that are used in the construction of the high-level keywords.|
+|[./utilities/](https://github.com/jenglezou/pasilla/tree/master/utilities)| Contains [GenerateScriptnProJS.hta](https://github.com/jenglezou/pasilla/blob/master/utilities/GenerateScriptnProJS.hta) which generates JavaScript test specifications and scripts from Excel spreadsheets. |
+|[./templates/](https://github.com/jenglezou/pasilla/tree/master/templates)| Contains the template specifications used by [GenerateScriptnProJS.hta](https://github.com/jenglezou/pasilla/blob/master/utilities/GenerateScriptnProJS.hta)|
+|(./tests/)[https://github.com/jenglezou/pasilla/tree/master/tests)|The Excel spreadsheets and the subfolders of gererated JavaScript test specifications and scripts. |
+|[./data/](https://github.com/jenglezou/pasilla/tree/master/data)| The centralised test data spreadsheet [TestData.xlsm](https://github.com/jenglezou/pasilla/blob/master/data/TestData.xlsm) and the generated test data files in the TestData subfolder.  |
