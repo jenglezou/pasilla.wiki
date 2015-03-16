@@ -4,4 +4,6 @@ It all sounds a little too good to be true and, in a way, it is.  The JavaScript
 
 # Overview
 
+<img width="300" src="https://github.com/jenglezou/pasilla/blob/master/documentation/ImagesForWiki/ProtractorRunOverview.png"/><img width="300" src="https://github.com/jenglezou/pasilla/blob/master/documentation/ImagesForWiki/PasillaRunOverview.png"/>
+
 ![PasillaRunOverview.png](https://github.com/jenglezou/pasilla/blob/master/documentation/ImagesForWiki/PasillaRunOverview.png)
