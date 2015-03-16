@@ -12,6 +12,8 @@ Pasilla is pretty much the same except for the introduction of a script file (en
 <img width="500" src="https://github.com/jenglezou/pasilla/blob/master/documentation/ImagesForWiki/PasillaRunOverviewGrey.png"/>
 
 ## Protractor Specification Vs Pasilla Script
+The main premise behind Pasilla is that its keyword-based approach makes the creation of test scripts easier.  This section compares a Protractor specification with the equivalent Pasilla script.
+
 ### Protractor Specification
 
 ````javascript
@@ -68,3 +70,7 @@ var Session1 = [
 
 module.exports = Session1;
 ````
+**Spreadsheet Script**
+The script above was actually generated from the following spreadsheet.
+
+![Example.xlsx.PNG](https://github.com/jenglezou/pasilla/blob/master/documentation/ImagesForWiki/Example.xlsx.PNG)
