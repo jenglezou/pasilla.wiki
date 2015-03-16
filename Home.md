@@ -70,7 +70,7 @@ var Session1 = [
 
 module.exports = Session1;
 ````
-**Spreadsheet Script**
+
 The script above was actually generated from the following spreadsheet.
 
 ![Example.xlsx.PNG](https://github.com/jenglezou/pasilla/blob/master/documentation/ImagesForWiki/Example.xlsx.PNG)
