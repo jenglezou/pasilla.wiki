@@ -11,90 +11,10 @@ Pasilla is pretty much the same except for the introduction of a script file (en
 
 <img width="500" src="https://github.com/jenglezou/pasilla/blob/master/documentation/ImagesForWiki/PasillaRunOverviewGrey.png"/>
 
-````Javascript
-describe('Example test scenario', function () {
+## Protractor Specification Vs Pasilla Script
+### Protractor Specification
 
-// ---------------------------------------------------
-// ---------------------------------------------------
-    it("Start", function () {
-
-        // code for functionality goes here
-        // can use expect().toEqual() for assertions
-    },120000);
-
-// ---------------------------------------------------
-// ---------------------------------------------------
-    it("Signin", function () {
-        var username='testuser1';
-		var password='3X4mpl3';
-
-        // code for functionality goes here
-        // can use expect().toEqual() for assertions
-    },120000);
-
-// ---------------------------------------------------
-// ---------------------------------------------------
-    it("DoSomething A", function () {
-        var dataItem1='DataItem';
-
-        // code for functionality goes here
-        // can use expect().toEqual() for assertions
-    },120000);
-
-// ---------------------------------------------------
-// ---------------------------------------------------
-    it("DoSomething B", function () {
-        var dataItem1='DataItem';
-
-        // code for functionality goes here
-        // can use expect().toEqual() for assertions
-    },120000);
-
-// ---------------------------------------------------
-// ---------------------------------------------------
-    it("DoSomething C", function () {
-        var dataItem1='DataItem';
-
-        // code for functionality goes here
-        // can use expect().toEqual() for assertions
-    },120000);
-
-// ---------------------------------------------------
-// ---------------------------------------------------
-    it("DoSomething D", function () {
-        var dataItem1='DataItem';
-
-        // code for functionality goes here
-        // can use expect().toEqual() for assertions
-    },120000);
-
-// ---------------------------------------------------
-// ---------------------------------------------------
-    it("DoSomething E", function () {
-        // code for functionality goes here
-        // can use expect().toEqual() for assertions
-    },120000);
-
-	// ---------------------------------------------------
-// ---------------------------------------------------
-    it("Signout", function () {
-
-        // code for functionality goes here
-        // can use expect().toEqual() for assertions
-    },120000);
-	
-// ---------------------------------------------------
-// ---------------------------------------------------
-    it("End", function () {
-
-        // code for functionality goes here
-        // can use expect().toEqual() for assertions
-    },120000);
-
-}, 60000);
-````
-
-````java
+````javascript
 describe('Example test scenario', function () {				// ---------------------------------------------------
                                                             // ---------------------------------------------------
 // ---------------------------------------------------          it("DoSomething C", function () {
@@ -137,4 +57,22 @@ describe('Example test scenario', function () {				// --------------------------
                                                                 },120000);
                                                             
                                                             }, 60000);
+````
+
+###Pasilla Script
+
+````javascript
+var Session1 = [
+	[{action:'Example.Start',params:[{browser:'chrome',url:'http://www.Example.com'}]}],
+	[{action:'Example.Signin',params:[{username:'testuser1',password:'3X4mpl3'}]}],
+	[{action:'Example.DoSomethingA',params:[{param1:'data1',param2:'data2'}]}],
+	[{action:'Example.DoSomethingB',params:[{param1:'data1',param2:'data2'}]}],
+	[{action:'Example.DoSomethingC',params:[{param1:'data1',param2:'data2'}]}],
+	[{action:'Example.DoSomethingD',params:[{param1:'data1',param2:'data2'}]}],
+	[{action:'Example.DoSomethingE',params:[{param1:'data1',param2:'data2'}]}],
+	[{action:'Example.Signout',params:[{none:''}]}],
+	[{action:'Example.End',params:[{none:''}]}]
+];
+
+module.exports = Session1;
 ````
