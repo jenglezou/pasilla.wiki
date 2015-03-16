@@ -71,6 +71,6 @@ var Session1 = [
 module.exports = Session1;
 ````
 
-The script above was actually generated from the following spreadsheet.
+The Pasilla script above was, in fact, generated from the following spreadsheet.
 
 ![Example.xlsx.PNG](https://github.com/jenglezou/pasilla/blob/master/documentation/ImagesForWiki/Example.xlsx.PNG)
