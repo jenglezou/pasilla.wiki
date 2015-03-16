@@ -74,3 +74,8 @@ module.exports = Session1;
 The Pasilla script above was, in fact, generated from the following spreadsheet.
 
 ![Example.xlsx.PNG](https://github.com/jenglezou/pasilla/blob/master/documentation/ImagesForWiki/Example.xlsx.PNG)
+
+## Folders and Files
+
+![FilesAndFolders.png](https://github.com/jenglezou/pasilla/blob/master/documentation/ImagesForWiki/FilesAndFolders.png)
+
