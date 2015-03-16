@@ -3,7 +3,7 @@
 It all sounds a little too good to be true and, in a way, it is.  The JavaScript Protractor code underpinning each keyword still has to be handcrafted.  Pasilla helps with this by standardising the way in which the keyword program code is written - how it is called, how it handles data passed to it, and how it can be reused and combined with other keywords.
 
 # Overview
-The diagram below shows the "traditional" organisation of a Protractor test. It involves a protractor config file (eg "protractorConfig.js") and one or more specification files that end with ".pro.js".  These files contain JavaScript code.   The specification file, "myTest.pro.js" in the example below, is in the Jasmine "describe/it" format.
+The diagram below shows the "traditional" organisation of a Protractor test. It involves a protractor config file (eg "protractorConfig.js") and one or more specification files that end with ".pro.js".  These files contain JavaScript code.   The specification file, "myTest.pro.js" in the example below, uses the Jasmine "describe/it" format.
 
 <img width="500" src="https://github.com/jenglezou/pasilla/blob/master/documentation/ImagesForWiki/ProtractorRunOverview.png"/>
 
