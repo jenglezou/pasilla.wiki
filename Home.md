@@ -9,5 +9,5 @@ The diagram below shows the "traditional" organisation of a Protractor test. It 
 
 Pasilla is pretty much the same except for the introduction of a script file (ending with ".script.js") and an optional test data file (ending with ".data.js") as shown in the diagram below.  Again, these files are JavaScript code files.  This time the "myTest.pro.js" specification file has a slightly different structure.  It still contains the "describe" but instead of a static sequence of "it" sections it uses a looping mechanism that reads in the "myTest.script.js" file and implements the appropriate set of "it" sections dynamically at run-time.
 
-<img width="500" src="https://github.com/jenglezou/pasilla/blob/master/documentation/ImagesForWiki/PasillaRunOverview.png"/>
+<img width="500" src="https://github.com/jenglezou/pasilla/blob/master/documentation/ImagesForWiki/PasillaRunOverviewGrey.png"/>
 
