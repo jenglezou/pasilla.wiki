@@ -133,11 +133,11 @@ Start a Bash command session by clicking on the Git Bash icon on the desktop ![G
 Open another Git Bash session and change directory to the parent of the tests (../tests/) and run the following command.
 
 ````javascript
-protractor protractorConfig.js --params.testEnv=training --capabilities.browserName="chrome" --specs="tests\AngularJSYourName\*.pro.js"
+protractor protractorConfig.js --params.testEnv=live --capabilities.browserName="chrome" --specs="tests\AngularJSYourName\*.pro.js"
 ````
 Check the test run results (defaults to /temp/AutomatedTestResults/ but this can be changed in [protractorConfig](https://github.com/jenglezou/pasilla/blob/master/protractorConfig.js))
 
 ##Step 10 - Try this for parallel execution
 ````javascript
-protractor protractorConfig.js --params.testEnv=training --capabilities.browserName="chrome" --capabilities.shardTestFiles=true  --capabilities.maxInstances=99 --specs="tests\AngularJSYourName\*.pro.js"
+protractor protractorConfig.js --params.testEnv=live --capabilities.browserName="chrome" --capabilities.shardTestFiles=true  --capabilities.maxInstances=99 --specs="tests\AngularJSYourName\*.pro.js"
 ````
