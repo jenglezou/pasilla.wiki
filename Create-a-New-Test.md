@@ -13,8 +13,8 @@
 * Node package ***[async](https://www.npmjs.com/package/async)*** - npm install async
 * Node package ***[dictionaryjs](https://www.npmjs.com/package/dictionaryjs)*** - npm install dictionaryjs
 * Node package ***[replace](https://www.npmjs.com/package/replace)*** - npm install replace
-* Node package ***[jasmine-reporters](https://www.npmjs.com/package/jasmine-reporters)*** - npm install jasmine-reporters
-* Node package ***[jasmine-spec-reporter](https://www.npmjs.com/package/jasmine-spec-reporter)*** - npm install jasmine-spec-reporter
+* Node package ***[jasmine-reporters](https://www.npmjs.com/package/jasmine-reporters)*** - npm install jasmine-reporters@1.0.1
+* Node package ***[jasmine-spec-reporter](https://www.npmjs.com/package/jasmine-spec-reporter)*** - npm install jasmine-spec-reporter@1.1.0
 
 ##Step 2 - Create tests/AngularJSYourName.xlsx
 ![AngularJSYourName.xls.png](https://github.com/jenglezou/pasilla/blob/master/documentation/ImagesForWiki/AngularJSYourName.xls.png)
