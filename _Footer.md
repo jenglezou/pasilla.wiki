@@ -1,3 +1,3 @@
 **Pasilla**
 
-How to: [Create a New Test](Create-a-New-Test)
+Links: [Tutorial - Create a New Test](Tutorial-Create-a-New-Test)
