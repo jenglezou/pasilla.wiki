@@ -11,7 +11,7 @@ The [example automated test](home#pasilla-script) described on the Home page sho
 
 
 
-There is a third JavaScript file that contains a JavaScript dictionary object of test data.  This file is generated from a centralised test data spreadsheet [TestData.xlsm] [https://github.com/jenglezou/pasilla/blob/master/data/TestData.xlsm "Click to got to the file").
+There is a third JavaScript file that contains a JavaScript dictionary object of test data.  This file is generated from a centralised test data spreadsheet [TestData.xlsm] (https://github.com/jenglezou/pasilla/blob/master/data/TestData.xlsm "Click to got to the file").
 
 This section will use the example test, but modified to contain data parameter placeholders. 
 
