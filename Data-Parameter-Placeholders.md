@@ -7,7 +7,7 @@ A data parameter placeholder is a text string enclosed in hashes (eg #USERNAME#)
 
 # Example Test with Data Parameter Placeholders
 
-The example automated test described in the [Home page](home#pasilla-script) shows the Excel test script and the generated test script object source file (.script.js). 
+The [example automated test](home#pasilla-script) described on the Home page shows the Excel test script and the generated test script object source file (.script.js). 
 
 
 
@@ -17,10 +17,10 @@ This section will use the example test, but modified to contain data parameter p
 
 ## Excel test script - ExampleWithDataParameters.xlsx
 Original test spreadsheet **Example.xlsx**:
-![Example.xlsx.png]([Example.xlsx.png] [https://github.com/jenglezou/pasilla/blob/master/documentation/ImagesForWiki/Example.xlsx.png)
+![Example.xlsx.PNG](https://github.com/jenglezou/pasilla/blob/master/documentation/ImagesForWiki/Example.xlsx.PNG)
 
 New version **ExampleWithDataParameters.xlsx** showing placeholders:
-![Example.xlsx.png]([ExampleWithDataParameters.xlsx.png] [https://github.com/jenglezou/pasilla/blob/master/documentation/ImagesForWiki/ExampleWithDataParameters.xlsx.png)
+![ExampleWithDataParameters.xlsx.png](https://github.com/jenglezou/pasilla/blob/master/documentation/ImagesForWiki/ExampleWithDataParameters.xlsx.png)
 
 As before, it contains only one sheet called ***Session1.script.js***. The difference between original and the new spreadsheet is that the in new one most of the parameter data has been replace by placeholders in the form ***#PLACEHOLDER#***.  For example, the username which was ***testuser1*** is now ***#USERNAME#***.
 
