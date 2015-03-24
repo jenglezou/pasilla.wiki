@@ -63,7 +63,7 @@ module.exports = Session1;
 An Excel spreadsheet file (shown below) is used as a centralised test data store.
 ![TestData.xlsm.png](https://github.com/jenglezou/pasilla/blob/master/documentation/ImagesForWiki/TestData.xlsm.png)
 
-It contains a set of mandatory sheets (Control, GLOBAL.data and Log) and a set of optional sheets (eg LIVE.data, SYSTEST.data, UAT.data, and LONDON.data).  The optional sheets represent variants of the data.  In this case the variants are used to represent a test environment. 
+It contains a set of mandatory sheets (Control, GLOBAL.data and Log) and a set of optional sheets (eg LIVE.data, SYSTEST.data, and UAT.data).  The optional sheets represent variants of the data.  In this case the variants are used to represent a test environment. 
 
 |Sheet|Description|
 |-----|-----------|
@@ -72,17 +72,15 @@ It contains a set of mandatory sheets (Control, GLOBAL.data and Log) and a set o
 |**LIVE.data**|A variant containing data specific to the LIVE environment.|
 |**SYSTEST.data**|A variant containing data specific to the SYSTEST environment.|
 |**UAT.data**|A variant containing data specific to the UAT environment.|
-|**LONDON.data**|A variant containing data specific to the LONDON environment.|
 |**Log**|History of generated data files.|
 
 ##Generated .data.js Files
-The ***Generate Data*** button runs the VBA code that generates a set of .data.js files. In the example test from above, ***CreateOrderAsPrincipalWithData***, the following files are generated in the ***TestData/** folder:
-* LIVE.CreateOrderAsPrincipalWithData.data.js
-* LONDON.CreateOrderAsPrincipalWithData.data.js
-* SYSTEST.CreateOrderAsPrincipalWithData.data.js
-* UAT.CreateOrderAsPrincipalWithData.data.js
+The ***Generate Data*** button runs the VBA code that generates a set of .data.js files. In the example test from above, ***ExampleWithDataParameters***, the following files are generated in the ***TestData/** folder:
+* LIVE.ExampleWithDataParameters.data.js
+* SYSTEST.ExampleWithDataParameters.data.js
+* UAT.ExampleWithDataParameters.data.js
 
-##Example data file SYSTEST.CreateOrderAsPrincipalWithData.data.js
+##Example data file SYSTEST.ExampleWithDataParameters.data.js
 This file is generated automatically.  It contains a JavaScript dictionary object populated with the lookup data for replacing the placeholders when running a test.
 
 ```javascript
@@ -112,7 +110,7 @@ module.exports = TestData;
 
 ```
 
-The LIVE.ExampleWithDataParameters.data.js file is loaded automatically by the test's .pro.js file.  This is shown in the code snippet below.
+The SYSTEST.ExampleWithDataParameters.data.js file is loaded automatically by the test's .pro.js file.  This is shown in the code snippet below.
 
 ***Session.pro.js***
 ```javascript
