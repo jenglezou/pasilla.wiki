@@ -22,3 +22,9 @@ module.exports = Session1;
 Creating and maintaining files in this JavaScript format may be considered a bit too much like programming for some users. Users are likely to be more comfortable with designing their test scripts using Excel.  So an Excel test script format has been developed from which the JavaScript test scripts can be generated.  The test script above was, in fact, generated from the following spreadsheet.
 
 ![Example.xlsx.PNG](https://github.com/jenglezou/pasilla/blob/master/documentation/ImagesForWiki/Example.xlsx.PNG)
+
+The format of a test script spreadsheet is fairly rigid.  Here are the main "rules":
+- the first row is ignored.  It is used to indicate that column be is the "action" column and subsequent columns are  for data parameters.
+- after that the spreadsheet consists of "heading" rows and "test step" rows 
+- a heading row is one with a blank column B
+- column B is only used to indicate the action data row 
