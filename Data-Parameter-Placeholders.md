@@ -72,7 +72,6 @@ It contains a set of mandatory sheets (Control, GLOBAL.data and Log) and a set o
 |**LIVE.data**|A variant containing data specific to the LIVE environment.|
 |**SYSTEST.data**|A variant containing data specific to the SYSTEST environment.|
 |**UAT.data**|A variant containing data specific to the UAT environment.|
-|**Log**|History of generated data files.|
 
 ##Generated .data.js Files
 The ***Generate Data*** button runs the VBA code that generates a set of .data.js files. In the example test from above, ***ExampleWithDataParameters***, the following files are generated in the ***TestData/*** folder:
