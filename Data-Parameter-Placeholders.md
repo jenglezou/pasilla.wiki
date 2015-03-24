@@ -75,42 +75,42 @@ It contains a set of mandatory sheets (Control, GLOBAL.data and Log) and a set o
 |**Log**|History of generated data files.|
 
 ##Generated .data.js Files
-The ***Generate Data*** button runs the VBA code that generates a set of .data.js files. In the example test from above, ***ExampleWithDataParameters***, the following files are generated in the ***TestData/** folder:
+The ***Generate Data*** button runs the VBA code that generates a set of .data.js files. In the example test from above, ***ExampleWithDataParameters***, the following files are generated in the ***TestData/*** folder:
 * LIVE.ExampleWithDataParameters.data.js
 * SYSTEST.ExampleWithDataParameters.data.js
 * UAT.ExampleWithDataParameters.data.js
 
-##Example data file SYSTEST.ExampleWithDataParameters.data.js
+##Example data file LIVE.ExampleWithDataParameters.data.js
 This file is generated automatically.  It contains a JavaScript dictionary object populated with the lookup data for replacing the placeholders when running a test.
 
 ```javascript
 var TestData = (function () {
-    function TestData() {}
-     TestData.prototype.load = function (dictData) {
-	dictData.set('#USERNAME#', 'testuser1');
-	dictData.set('#PASSWORD#', '3X4mpl3');
-	dictData.set('#PARAM1#', 'data1');
-	dictData.set('#PARAM2#', 'data2');
-	dictData.set('#SESSION1.USERNAME#', 'John');
-	dictData.set('#NAME#', 'value');
-	dictData.set('#RANDOM1#', '{RANDOM(100, 20000, 10)}');
-	dictData.set('#{RANDOM1}#', 'RANDOM(100, 20000, 10)');
-	dictData.set('#RANDOM2#', '{RANDOM(10, 9999, 1)}');
-	dictData.set('#{RANDOM2}#', 'RANDOM(10, 9999, 1)');
-	dictData.set('#SEQUENCE1#', '{SEQUENCE(100, 2)}');
-	dictData.set('#{SEQUENCE1}#', 'SEQUENCE(100, 2)');
-	dictData.set('#ENVIRONMENT#', 'LIVE');
-	dictData.set('#VERSION#', '1');
-	dictData.set('#CREATEME#', 'True');
-	dictData.set('#SESSION1.USERNAME#', 'Jane');
-    };
-    return TestData;
+	function TestData() {}
+	TestData.prototype.load = function (dictData) {
+		dictData.set('#USERNAME#', 'testuser1');
+		dictData.set('#PASSWORD#', '3X4mpl3');
+		dictData.set('#PARAM1#', 'data1');
+		dictData.set('#PARAM2#', 'data2');
+		dictData.set('#SESSION1.USERNAME#', 'John');
+		dictData.set('#NAME#', 'value');
+		dictData.set('#RANDOM1#', '{RANDOM(100, 20000, 10)}');
+		dictData.set('#{RANDOM1}#', 'RANDOM(100, 20000, 10)');
+		dictData.set('#RANDOM2#', '{RANDOM(10, 9999, 1)}');
+		dictData.set('#{RANDOM2}#', 'RANDOM(10, 9999, 1)');
+		dictData.set('#SEQUENCE1#', '{SEQUENCE(100, 2)}');
+		dictData.set('#{SEQUENCE1}#', 'SEQUENCE(100, 2)');
+		dictData.set('#ENVIRONMENT#', 'LIVE');
+		dictData.set('#VERSION#', '1');
+		dictData.set('#CREATEME#', 'True');
+		dictData.set('#SESSION1.USERNAME#', 'Jane');
+	};
+	return TestData;
 })();
 module.exports = TestData;
 
 ```
 
-The SYSTEST.ExampleWithDataParameters.data.js file is loaded automatically by the test's .pro.js file.  This is shown in the code snippet below.
+The LIVE.ExampleWithDataParameters.data.js file is loaded automatically by the test's .pro.js file.  This is shown in the code snippet below.
 
 ***Session.pro.js***
 ```javascript
