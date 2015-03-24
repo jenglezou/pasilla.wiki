@@ -111,7 +111,7 @@ module.exports = TestData;
 
 The LIVE.ExampleWithDataParameters.data.js file is loaded automatically by the test's .pro.js file.  This is shown in the code snippet below.
 
-***Session.pro.js***
+***Session1.pro.js***
 ```javascript
 // Code snippet that loads the data.js file ...
 var Dictionary = require('dictionaryjs');
