@@ -35,4 +35,8 @@ The format of a test script spreadsheet is fairly rigid.  Here are the main "rul
 - column A is the "skip" column and can be used to "skip" a test step. If column A of a test step contains any value then the test step will be skipped. It has no effect on heading rows. 
 
 ###Multiple sheets
-The spreadsheet format supports multiple test scripts in one Excel file. Each sheet name must end with ".script.js".  The use of multiple sheets in an Excel file can be used in the following ways:
+The spreadsheet format supports multiple test scripts in one Excel file. Each sheet name must end with ".script.js".  The support for multiple sheets offers some flexibility to how they can be used in test scenarios.  
+
+- **Test maintenance or organisation**. An excel file can be used to maintain a set of test scripts. It can contain a set of test script that share common data parameters.
+- **Sequential execution**.  Sheets can be named such that Protractor will execute them in the desired order.
+- **Concurrent execution**.  Tests can simply be run in parallel to minimise overall running time. In more complex test scenarios, tests can be run in parallel to represent, for example, concurrent user sessions and interactions.
