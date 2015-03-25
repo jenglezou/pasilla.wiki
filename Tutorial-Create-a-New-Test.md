@@ -130,7 +130,7 @@ module.exports = AngularJSPrivateKeywords;
 Start a Bash command session by clicking on the Git Bash icon on the desktop ![GitBashDesktopIcon.png](https://github.com/jenglezou/pasilla/blob/master/documentation/ImagesForWiki/GitBashDesktopIcon.png) or on the Git Bash entry in the start menu to start a Git Bash command window session.  Then enter ***webdriver-manager start*** at the $ prompt to start Selenium webdriver. (The very first time you do this you should run ***webdriver-manager update*** beforehand).
 
 ##Step 9 - Run the test
-Open another Git Bash session and change directory to the parent of the tests (../tests/) and run the following command.
+Open another Git Bash session and change directory to the parent of the tests folder (../tests/) and run the following command.
 
 ````javascript
 protractor protractorConfig.js --params.testEnv=live --capabilities.browserName="chrome" --specs="tests\AngularJSYourName\*.pro.js"
