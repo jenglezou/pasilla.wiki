@@ -24,7 +24,10 @@ Creating and maintaining files in this JavaScript format may be considered a bit
 ![Example.xlsx.PNG](https://github.com/jenglezou/pasilla/blob/master/documentation/ImagesForWiki/Example.xlsx.PNG)
 
 The format of a test script spreadsheet is fairly rigid.  Here are the main "rules":
-- the first row is ignored.  It is used to indicate that column be is the "action" column and subsequent columns are  for data parameters.
-- after that the spreadsheet consists of "heading" rows and "test step" rows 
-- a heading row is one with a blank column B
-- column B is only used to indicate the action data row 
+- the first row is ignored.  It is used to indicate that column B is the "action" column and column C and subsequent columns are  for data parameters.
+- from row two onwards the spreadsheet consists of "heading" rows and "test step" rows 
+- a **heading** row is one that does not have an action - its column B is blank. Columns C, D and so on contain headings which are used as **parameter names**.  There can be a variable number of parameter names but there should not be any gaps. The parameter names will be used as JavaScript property names so their case and spelling is IMPORTANT.
+- a **test step** row contains an action in column B and parameter values in columns C, D and so on. The parameter values correspond to the parameter names and can be blank.
+- multiple test step rows can follow a heading row.  This helps to keep things succinct and readable. A heading row applies to all subsequent test step rows until the next heading row is encountered. 
+- the use of explicit parameter names (and values) means they can be specified in any order.
+- column A is the "skip" column and can be used to "skip" a test step. If column A of a test step contains any value then the test step will be skipped. It has no effect on heading rows. 
