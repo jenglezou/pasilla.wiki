@@ -37,6 +37,8 @@ The format of a test script spreadsheet is fairly rigid.  Here are the main "rul
 ###Multiple sheets
 The spreadsheet format supports multiple test scripts in one Excel file. Each sheet name must end with ".script.js".  The support for multiple sheets offers some flexibility to how they can be used in test scenarios.  
 
-- **Test maintenance or organisation**. An excel file can be used to maintain a set of test scripts. It can contain a set of test script that share common data parameters.
+- **Convenience (for test organisation and maintenance)**. An excel file can be used to maintain a set of test scripts. It can contain a set of test script that share common data parameters.
 - **Sequential execution**.  Sheets can be named such that Protractor will execute them in the desired order.
 - **Concurrent execution**.  Tests can simply be run in parallel to minimise overall running time. In more complex test scenarios, tests can be run in parallel to represent, for example, concurrent user sessions and interactions.
+
+The JavaScript generation utility [GenerateScriptnProJS.hta] (https://github.com/jenglezou/pasilla/blob/master/utilities) creates a folder corresponding to the Excel file name (tests/Example in this case).  It then creates a .script.js and a .pro.js for each sheet in the Excel file.
